@@ -1,0 +1,6 @@
+{
+  "name": "Chehra Films - Full of Life (Gulmarg Kashmir)",
+  "description": "Official portal for Chehra Films' upcoming feature 'Full of Life' shot in Gulmarg, Kashmir. Featuring movie nominations, crew applications, and real-time Excel reporting for sachinpareek026@gmail.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
